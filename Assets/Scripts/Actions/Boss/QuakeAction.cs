@@ -15,11 +15,11 @@ public class QuakeAction : Action
 
     public override List<Vector3Int> GetThreatenedLocations(Entity entity, Vector3Int targetLocation, Room room)
     {
-        List<Vector3Int> targets = new List<Vector3Int>() { targetLocation };
+        List<Vector3Int> targets = new() { targetLocation };
 
         for (int i = 1; i < radius; i++)
         {
-            foreach (var direction in new List<Vector3Int>() { new Vector3Int(i, i, 0), new Vector3Int(-i, i, 0), new Vector3Int(i, -i, 0), new Vector3Int(-i, -i, 0) })
+            foreach (var direction in new List<Vector3Int>() { new(i, i, 0), new(-i, i, 0), new(i, -i, 0), new(-i, -i, 0) })
             {
                 var location = targetLocation + direction;
 

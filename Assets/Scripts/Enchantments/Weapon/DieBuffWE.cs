@@ -49,7 +49,7 @@ public class DieBuffWE : WeaponEnchantment
     {
         action.die.bonusMaxRoll += maxBonus;
 
-        ModifierTag modifier = new ModifierTag($"+{maxBonus} maximum range", name);
+        ModifierTag modifier = new($"+{maxBonus} maximum range", name);
         action.AddOrOverwriteModifier(modifier);
     }
 
@@ -57,7 +57,7 @@ public class DieBuffWE : WeaponEnchantment
     {
         action.die.bonusMinRoll += minBonus;
 
-        ModifierTag modifier = new ModifierTag($"+{minBonus} minimum range", name);
+        ModifierTag modifier = new($"+{minBonus} minimum range", name);
         action.AddOrOverwriteModifier(modifier);
     }
 

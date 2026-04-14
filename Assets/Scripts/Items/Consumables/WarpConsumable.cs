@@ -21,7 +21,7 @@ public class WarpConsumable : Consumable
     // Find a random, empty location in room and warp to it
     public override IEnumerator Use(Entity entity)
     {
-        List<Vector3Int> openLocations = new List<Vector3Int>();
+        List<Vector3Int> openLocations = new();
 
         // Find all valid locations
         Vector3Int location;

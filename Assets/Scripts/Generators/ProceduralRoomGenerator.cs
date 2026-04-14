@@ -70,8 +70,8 @@ public class ProceduralRoomGenerator
     private Vector3Int SetPathways(RoomTile[,] tiles)
     {
         // Get all 4 possible corners
-        Vector3Int[] possibleEntranceCorners = {new Vector3Int(1, 1), new Vector3Int(1, height - 2),
-                                                new Vector3Int(width - 2, height - 2), new Vector3Int(width - 2, 1)};
+        Vector3Int[] possibleEntranceCorners = {new(1, 1), new(1, height - 2),
+                                                new(width - 2, height - 2), new(width - 2, 1)};
 
         // Set entrance to a random set of corners
         var entranceLocation = possibleEntranceCorners[Random.Range(0, possibleEntranceCorners.Length)];
@@ -87,7 +87,7 @@ public class ProceduralRoomGenerator
     private void GenerateRandomFloors(RoomTile[,] tiles)
     {
         // Now only iterate through 
-        System.Random rng = new System.Random();
+        System.Random rng = new();
         for (int i = 0; i < width; i++)
         {
             for (int j = 0; j < height; j++)
@@ -104,7 +104,7 @@ public class ProceduralRoomGenerator
     private void CreateDijkstraMap(Vector3Int startLocation, int[,] map, RoomTile[,] tiles)
     {
         bool[,] visited = new bool[width, height];
-        Queue<Vector3Int> queue = new Queue<Vector3Int>();
+        Queue<Vector3Int> queue = new();
 
         queue.Enqueue(startLocation);
         map[startLocation.x, startLocation.y] = 1;

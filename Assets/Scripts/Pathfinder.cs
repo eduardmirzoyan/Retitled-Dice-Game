@@ -88,7 +88,7 @@ public class Pathfinder
 
     private List<Vector3Int> GetFinalPath(Node start, Node end)
     {
-        List<Vector3Int> result = new List<Vector3Int>();
+        List<Vector3Int> result = new();
 
         var current = end;
 

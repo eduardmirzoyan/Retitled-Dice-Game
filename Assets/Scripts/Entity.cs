@@ -19,7 +19,7 @@ public class Entity : ScriptableObject
     [Header("Variable Stats")]
     public AI AI;
     public List<Action> innateActions;
-    public List<Weapon> weapons = new List<Weapon>(2);
+    public List<Weapon> weapons = new(2);
     public List<EntityEnchantment> enchantments;
 
     [Header("Dynamic Data")]
@@ -115,7 +115,7 @@ public class Entity : ScriptableObject
 
     public List<Action> AllActions()
     {
-        List<Action> result = new List<Action>();
+        List<Action> result = new();
 
         // First add innate actions
         if (innateActions != null)

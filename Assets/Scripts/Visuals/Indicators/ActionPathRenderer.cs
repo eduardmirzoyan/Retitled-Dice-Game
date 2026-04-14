@@ -42,7 +42,7 @@ public class ActionPathRenderer : MonoBehaviour
         else
             height = (end.y + start.y) / 2;
 
-        Vector3 middle = new Vector3((end.x + start.x) / 2, height, 0);
+        Vector3 middle = new((end.x + start.x) / 2, height, 0);
 
         for (int i = 0; i < numPoints; i++)
         {

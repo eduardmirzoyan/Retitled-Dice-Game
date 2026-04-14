@@ -7,7 +7,7 @@ public class PiercingRangedAction : Action
 {
     public override List<Vector3Int> GetValidLocations(Vector3Int startLocation, Room room)
     {
-        List<Vector3Int> targets = new List<Vector3Int>();
+        List<Vector3Int> targets = new();
 
         // Search in each direction
         foreach (var direction in cardinalDirections)
@@ -45,7 +45,7 @@ public class PiercingRangedAction : Action
 
     public override List<Vector3Int> GetThreatenedLocations(Entity entity, Vector3Int targetLocation, Room room)
     {
-        List<Vector3Int> result = new List<Vector3Int>();
+        List<Vector3Int> result = new();
 
         Vector3Int start = entity.location;
         Vector3Int end = targetLocation;

@@ -43,7 +43,7 @@ public class SettingsManager : MonoBehaviour
         resolutionsDropdown.ClearOptions();
 
         // Format resolutions
-        List<string> options = new List<string>();
+        List<string> options = new();
         int currentResIndex = 0;
 
         for (int i = 0; i < resolutions.Length; i++)

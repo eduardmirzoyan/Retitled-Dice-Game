@@ -9,7 +9,7 @@ public class SmashAction : Action
 
     public override List<Vector3Int> GetValidLocations(Vector3Int startLocation, Room room)
     {
-        List<Vector3Int> targets = new List<Vector3Int>();
+        List<Vector3Int> targets = new();
 
         foreach (var direction in cardinalDirections)
         {
@@ -26,7 +26,7 @@ public class SmashAction : Action
 
     public override List<Vector3Int> GetThreatenedLocations(Entity entity, Vector3Int targetLocation, Room room)
     {
-        List<Vector3Int> targets = new List<Vector3Int>();
+        List<Vector3Int> targets = new();
 
         Vector3Int forward = targetLocation - entity.location;
         Vector3Int left = Vector3Int.RoundToInt(Vector3.Cross(forward, Vector3Int.forward));

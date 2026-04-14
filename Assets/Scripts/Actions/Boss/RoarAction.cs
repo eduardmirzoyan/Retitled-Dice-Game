@@ -14,7 +14,7 @@ public class RoarAction : Action
 
     public override List<Vector3Int> GetThreatenedLocations(Entity entity, Vector3Int targetLocation, Room room)
     {
-        List<Vector3Int> targets = new List<Vector3Int>();
+        List<Vector3Int> targets = new();
 
         for (int i = targetLocation.x - radius; i <= targetLocation.x + radius; i++)
         {

@@ -9,7 +9,7 @@ public class FireballAction : Action
 
     public override List<Vector3Int> GetValidLocations(Vector3Int startLocation, Room room)
     {
-        List<Vector3Int> targets = new List<Vector3Int>();
+        List<Vector3Int> targets = new();
 
         // Check in each direction
         foreach (var direction in cardinalDirections)
@@ -27,7 +27,7 @@ public class FireballAction : Action
 
     public override List<Vector3Int> GetThreatenedLocations(Entity entity, Vector3Int targetLocation, Room room)
     {
-        List<Vector3Int> targets = new List<Vector3Int>() { targetLocation };
+        List<Vector3Int> targets = new() { targetLocation };
 
         if (!useCrossPattern)
         {
@@ -45,7 +45,7 @@ public class FireballAction : Action
         else
         {
             // Check X pattern
-            foreach (var direction in new Vector3Int[] { new Vector3Int(1, 1), new Vector3Int(-1, 1), new Vector3Int(1, -1), new Vector3Int(-1, -1) })
+            foreach (var direction in new Vector3Int[] { new(1, 1), new(-1, 1), new(1, -1), new(-1, -1) })
             {
                 Vector3Int newLocation = targetLocation + direction;
 

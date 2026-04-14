@@ -54,7 +54,7 @@ public class GoldToDamageWE : WeaponEnchantment
                     action.bonusDamage += bonusGranted;
 
                     // Create tag
-                    ModifierTag modifier = new ModifierTag($"+{bonusGranted} damage", name);
+                    ModifierTag modifier = new($"+{bonusGranted} damage", name);
                     action.AddOrOverwriteModifier(modifier);
                 }
             }

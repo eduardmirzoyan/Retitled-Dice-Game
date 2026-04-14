@@ -33,7 +33,7 @@ public class WeaponGenerator : ScriptableObject
         System.Random rng = new();
 
         // Decide how total slots
-        List<WeaponEnchantment> enchantments = new List<WeaponEnchantment>();
+        List<WeaponEnchantment> enchantments = new();
         for (int i = 0; i < maxPossibleSlots; i++)
         {
             // Fill minimum

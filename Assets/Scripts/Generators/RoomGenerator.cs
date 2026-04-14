@@ -15,14 +15,14 @@ public enum RoomSize
 public class RoomGenerator : ScriptableObject
 {
     [Header("Regular Data")]
-    [SerializeField] private Vector2Int roomSize = new Vector2Int(10, 10);
+    [SerializeField] private Vector2Int roomSize = new(10, 10);
     [SerializeField][Range(0f, 1f)] private float floorChance;
 
     [Header("Shop Data")]
-    [SerializeField] private Vector2Int shopSize = new Vector2Int(5, 5);
+    [SerializeField] private Vector2Int shopSize = new(5, 5);
 
     [Header("Shop Data")]
-    [SerializeField] private Vector2Int arenaSize = new Vector2Int(10, 10);
+    [SerializeField] private Vector2Int arenaSize = new(10, 10);
     [SerializeField][Range(0f, 1f)] private float arenaFloorChance;
 
     public Room GenerateCustomRoom()

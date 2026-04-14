@@ -41,7 +41,7 @@ public class OnConsumableWE : WeaponEnchantment
                     numTriggered++;
 
                     // Log changes
-                    ModifierTag modifier = new ModifierTag($"+{numTriggered} damage", name);
+                    ModifierTag modifier = new($"+{numTriggered} damage", name);
                     action.AddOrOverwriteModifier(modifier);
                 }
             }

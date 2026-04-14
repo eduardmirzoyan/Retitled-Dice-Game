@@ -210,7 +210,7 @@ public class GameManager : MonoBehaviour
                 break;
             case RoomType.Shop:
 
-                Vector3Int center = new Vector3Int(room.width / 2, room.height / 2);
+                Vector3Int center = new(room.width / 2, room.height / 2);
                 // Generate a shopkeeper in hardcoded location
                 var shopkeeper = enemyGenerator.GenerateShopkeeper();
                 Vector3Int location = center;
@@ -914,7 +914,7 @@ public class GameManager : MonoBehaviour
     public void InspectLocation(Vector3Int location)
     {
         Entity entity = null;
-        List<Vector3Int> locations = new List<Vector3Int>();
+        List<Vector3Int> locations = new();
         Action action = null;
 
         if (!room.IsOutOfBounds(location))

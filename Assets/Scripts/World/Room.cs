@@ -14,9 +14,6 @@ public class Room : ScriptableObject
 
     public int numKeys;
 
-    public RoomTile entranceTile;
-    public RoomTile exitTile;
-
     public List<Entity> neutralEntities;
     public List<Entity> hostileEntities;
     public List<Entity> alliedEntities;

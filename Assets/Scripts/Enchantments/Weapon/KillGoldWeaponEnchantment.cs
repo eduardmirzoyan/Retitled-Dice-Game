@@ -12,7 +12,7 @@ public class KillGoldWeaponEnchantment : WeaponEnchantment
         this.weapon = weapon;
         GameEvents.instance.onEntityKillEntity += GrantGold;
 
-        ModifierTag modifier = new ModifierTag($"On Kill: +{goldOnKill} Gold", name);
+        ModifierTag modifier = new($"On Kill: +{goldOnKill} Gold", name);
         foreach (var action in weapon.actions)
         {
             if (action.actionType == ActionType.Attack)

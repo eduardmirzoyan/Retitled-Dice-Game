@@ -12,7 +12,7 @@ public class CrossMeleeAction : Action
 
     public override List<Vector3Int> GetThreatenedLocations(Entity entity, Vector3Int targetLocation, Room room)
     {
-        List<Vector3Int> targets = new List<Vector3Int>();
+        List<Vector3Int> targets = new();
         int range = die.value;
 
         // Search in each direction up to range

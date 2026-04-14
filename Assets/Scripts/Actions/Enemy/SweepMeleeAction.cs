@@ -7,7 +7,7 @@ public class SweepMeleeAction : Action
 {
     public override List<Vector3Int> GetValidLocations(Vector3Int startLocation, Room room)
     {
-        List<Vector3Int> targets = new List<Vector3Int>();
+        List<Vector3Int> targets = new();
 
         foreach (var direction in cardinalDirections)
         {

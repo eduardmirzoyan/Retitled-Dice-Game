@@ -12,7 +12,7 @@ public class ArtilleryAction : Action
 
     public override List<Vector3Int> GetThreatenedLocations(Entity entity, Vector3Int targetLocation, Room room)
     {
-        List<Vector3Int> targets = new List<Vector3Int>() { targetLocation };
+        List<Vector3Int> targets = new() { targetLocation };
 
         // Form + pattern
         foreach (var direction in cardinalDirections)
