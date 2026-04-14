@@ -1,0 +1,9 @@
+﻿<Solution>
+  <Project Path="Assembly-CSharp.csproj" />
+  <Project Path="PrimeTween.Demo.csproj" />
+  <Project Path="Unity.2D.Tilemap.Extras.csproj" />
+  <Project Path="PrimeTween.Debug.csproj" />
+  <Project Path="Unity.2D.Tilemap.Extras.Editor.csproj" />
+  <Project Path="PrimeTween.Installer.csproj" />
+  <Project Path="Unity.2D.Tilemap.Extras.Placeholder.EditorTests.csproj" />
+</Solution>
